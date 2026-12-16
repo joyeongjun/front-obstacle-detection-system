@@ -6,15 +6,11 @@
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi%204-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
 
-[시연 영상](#-시연-영상) · [직접 구현한 기능](#-직접-구현한-기능) · [감지 기준](#-거리별-감지-기준) · [실행 방법](#-실행-방법)
+[감지 화면](#-감지-화면) · [직접 구현한 기능](#-직접-구현한-기능) · [감지 기준](#-거리별-감지-기준) · [실행 방법](#-실행-방법)
 
-## 🎬 시연 영상
+## 📷 감지 화면
 
-[![장애물이 가까워지며 대시보드가 위험에서 정지 경고로 전환되는 모습](demo/preview.gif)](demo/obstacle-detection.mp4)
-
-[▶ 전체 시연 영상 보기](demo/obstacle-detection.mp4) · 28초
-
-센서에 손을 가까이 대면 방향별 거리와 가장 가까운 장애물의 거리가 바뀝니다. 대시보드가 거리 기준에 따라 주의·위험·정지 경고를 표시하는 모습을 실제 장치와 함께 볼 수 있습니다.
+센서에 손을 가까이 대면 방향별 거리와 가장 가까운 장애물의 거리가 바뀝니다. 아래 화면은 거리 기준에 따른 위험·정지 경고를 보여 줍니다.
 
 | `DANGER` · 9.8cm | `STOP` · 2.6cm |
 | :---: | :---: |
@@ -108,7 +104,6 @@ python3 parking/app.py
 | --- | --- |
 | [parking/app.py](parking/app.py) | 센서 스캔, 거리 판정, LED·부저 제어, Flask API |
 | [parking/templates/index.html](parking/templates/index.html) | 방향별 거리와 경고를 표시하는 대시보드 |
-| [demo/](demo/) | 영상과 GIF |
 | [docs/images/](docs/images/) | 대시보드 및 시제품 캡처 |
 
 웹 페이지와 API, 거리 경계값, LED·부저 제어는 모의 GPIO 환경에서 확인했습니다. 실제 장치 화면은 제공된 시연 영상에서 발췌했습니다.
